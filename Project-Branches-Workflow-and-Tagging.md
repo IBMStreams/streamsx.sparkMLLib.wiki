@@ -3,6 +3,7 @@
 * v1.0.x_m - Maintenance branch for toolkit release 1.0.x
 * v1.1.x_m - Maintenance branch for toolkit release 1.1.x
 * v1.1.1_m - Maintenance branch for toolkit release 1.1.1
+* gh_pages - Toolkit documentation
 
 # Workflow
 Use feature development branches and bugfix branches to develop new features or bug fixes. ( `dev_xxx`, `feature_xxx` or `fix_xxx` )
